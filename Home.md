@@ -28,7 +28,7 @@ cmake .. -DCOMPILE_CURL=ON
 ### SQLITE
 cmake .. -DCOMPILE_SQLITE=ON
 
-#Problems 
+# Problems 
 If you encounter this problem 
 ./cod_lnxded: /lib/i386-linux-gnu/libc.so.6: version `GLIBC_2.38' not found (required by ./iw1x.so)
 
