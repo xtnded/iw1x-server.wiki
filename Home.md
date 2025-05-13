@@ -6,6 +6,7 @@
 - mkdir build
 - cd build
 - cmake ..
+- make
 
 ### Debug
 cmake .. -DDEBUG_BUILD=ON
