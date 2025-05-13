@@ -2,7 +2,7 @@
 
 ## Linux
 
-- cd iw1x-server1.
+- cd iw1x-server
 - mkdir build
 - cd build
 - cmake ..
