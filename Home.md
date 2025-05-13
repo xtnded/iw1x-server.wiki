@@ -5,7 +5,7 @@
 
 # Instalation
 
-## Linux
+### Linux
 
 - cd iw1x-server
 - mkdir build
