@@ -1,5 +1,5 @@
-#Supported OS: Ubuntu 24.04
-#Unsuppported OS: Debian 12 and lower
+# Supported OS: Ubuntu 24.04
+# Unsuppported OS: Debian 12 and lower
 
 ## Dependencies
 
