@@ -1,3 +1,6 @@
+#Supported OS: Ubuntu 24.04
+#Unsuppported OS: Debian 12 and lower
+
 ## Dependencies
 
 `$ sudo dpkg --add-architecture i386 && sudo apt update -y`<br>
