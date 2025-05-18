@@ -39,3 +39,8 @@ do this:
 
 - sudo apt update
 - sudo apt upgrade libc6
+
+
+## Configuration
+To make it work add following cvar in server configuration:
+sv_downloadForce 1
