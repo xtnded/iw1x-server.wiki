@@ -7,9 +7,7 @@
 `$ sudo apt install build-essential g++-multilib libc6-dev-i386`
 
 ## SQLITE & CURL
-`sudo apt-get install libsqlite3-dev:i386`
-`sudo apt-get install libcurl4-openssl-dev:i386`
-`sudo apt-get install libssl-dev:i386`
+`sudo apt-get install libsqlite3-dev:i386 libcurl4-openssl-dev:i386 libssl-dev:i386`
 
 # Instalation
 
